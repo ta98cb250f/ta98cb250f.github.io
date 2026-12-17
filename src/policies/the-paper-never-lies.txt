@@ -1,0 +1,87 @@
+# Privacy Policy — The Paper Never Lies
+
+Last updated: December 17, 2026
+
+This policy explains how "The Paper Never Lies" (Newsdesk), developed by YoshiGame, handles your information.
+
+## Information we collect
+We do not run our own servers and do not collect your personal data ourselves. The game is free to play to the end and shows ads provided by Google AdMob: a banner at the bottom of the screen when you hold the device upright, and occasionally a full-screen ad at the end of an in-game day. You can buy a one-time in-app purchase that removes the ads. Apple handles the payment through the App Store; we never receive your payment details, and the game only checks with the App Store whether the purchase has been made. It connects to the network only to show ads and to check this purchase.
+
+## Advertising (Google AdMob)
+To show ads, the Google Mobile Ads SDK in the game sends information to Google. According to Google, this can include:
+- device identifiers: the advertising identifier (IDFA) only if you allow tracking, and an identifier for this app on your device
+- approximate location, derived from your IP address
+- how you interact with ads (for example, views and taps)
+- diagnostic information, such as crash logs and app performance
+Google uses this to show, measure and improve ads and to prevent fraud, under its own policies:
+How Google uses information from sites or apps that use its services: https://policies.google.com/technologies/partner-sites
+Google Privacy Policy: https://policies.google.com/privacy
+We do not receive this information ourselves, except as aggregated reports from AdMob.
+
+## Tracking permission (iPhone and iPad)
+Before the advertising identifier can be used, the game asks for your permission through Apple's App Tracking Transparency. If you decline, you still see ads, but they are not personalized with that identifier. You can change this at any time in Settings > Privacy & Security > Tracking on your device.
+
+## Users in the EEA, the UK and Switzerland
+A consent message from Google asks how your data may be used for advertising. You can change your choice at any time from the game's Settings > Ad Privacy Settings.
+
+## Data stored on your device
+Save data, the endings you have seen, and settings are stored only on your device. They may be included in your device backups, which are handled by the device maker under their privacy policy. Deleting the app deletes this data.
+
+## Device features
+The game does not access your device's camera, microphone, photo library, contacts, or precise location.
+
+## Beta testing (TestFlight)
+If you test a beta version through Apple's TestFlight, Apple may share with us the crash reports, screenshots and comments you choose to send, and, depending on how you joined, the name and email address you were invited with. Apple handles this under its own privacy policy: https://www.apple.com/legal/privacy/ We use it only to fix and improve the game.
+
+## Children
+The game is not directed at children under 13, and we do not knowingly collect information from children. Ads are limited to content rated for teens and older.
+
+## Changes
+If this policy changes, we will update this page and the date above before the version with the change is released.
+
+## Contact
+yoshigame832+newsdesk@gmail.com
+
+# プライバシーポリシー — The Paper Never Lies
+
+最終更新日: 2026年12月17日
+
+このポリシーは、YoshiGame が開発した「The Paper Never Lies」（Newsdesk）での情報の扱いを説明するものです。
+
+## 集める情報
+私たちは自分のサーバーを持たず、あなたの個人のデータを自分で集めることはありません。本ゲームは最後まで無料で遊べ、Google AdMob による広告を表示します（端末を縦に持ったときの画面下のバナーと、ゲーム内の一日の終わりにときどき出る全画面の広告）。広告を消す一回きりのアプリ内課金があります。支払いは Apple が App Store で扱い、私たちが支払いの情報を受け取ることはありません。ゲームは購入が済んでいるかを App Store に確かめるだけです。通信は広告の表示と、この購入の確かめのためだけに行います。
+
+## 広告（Google AdMob）
+広告を表示するため、ゲームに入っている Google Mobile Ads SDK が Google に情報を送ります。Google によると、次のものが含まれることがあります。
+- 端末の識別子：広告識別子（IDFA。追跡を許可した場合だけ）と、この端末でのこのアプリの識別子
+- IP アドレスから推定したおおよその位置
+- 広告への反応（表示・タップなど）
+- クラッシュの記録やアプリの動作の情報などの診断情報
+Google はこれを広告の表示・効果の測定と改善・不正の防止に使い、Google のポリシーに従って扱います。
+Google のサービスを使用するサイトやアプリから収集した情報の Google による使用: https://policies.google.com/technologies/partner-sites?hl=ja
+Google プライバシー ポリシー: https://policies.google.com/privacy?hl=ja
+私たちがこれらの情報を受け取ることはありません（AdMob の集計された報告を除く）。
+
+## 追跡の許可（iPhone・iPad）
+広告識別子を使う前に、Apple の App Tracking Transparency で許可をお尋ねします。許可しない場合も広告は表示されますが、広告識別子を使った個人に合わせた広告にはなりません。許可は端末の「設定」＞「プライバシーとセキュリティ」＞「トラッキング」でいつでも変えられます。
+
+## 欧州経済領域・英国・スイスの方
+Google の同意のメッセージで、広告へのデータの使い方をお尋ねします。選んだ内容は、ゲームの「設定」＞「広告のプライバシー設定」でいつでも変えられます。
+
+## 端末に保存されるデータ
+セーブデータ、見た結末、設定は端末の中にだけ保存されます。端末のバックアップに含まれることがあり、その扱いは端末のメーカーのプライバシーポリシーに従います。アプリを削除すると、これらのデータも削除されます。
+
+## 端末の機能
+端末のカメラ・マイク・写真ライブラリ・連絡先・正確な位置情報は使いません。
+
+## ベータテスト（TestFlight）
+Apple の TestFlight でベータ版をテストする場合、あなたが送ると選んだクラッシュの記録・スクリーンショット・コメントと、参加のしかたによっては招待に使った名前とメールアドレスが、Apple から私たちに共有されることがあります。これは Apple のプライバシーポリシーに従って扱われます: https://www.apple.com/jp/legal/privacy/ 私たちはゲームの修正と改善にだけ使います。
+
+## 子どもについて
+本ゲームは 13 歳未満の子どもを対象にしておらず、子どもの情報を意図して集めることはありません。広告は 13 歳以上向けの内容に限っています。
+
+## 変更
+このポリシーを変えるときは、変更を含む版を出す前に、このページと上の日付を更新します。
+
+## お問い合わせ
+yoshigame832+newsdesk@gmail.com

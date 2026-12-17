@@ -1,0 +1,47 @@
+The Paper Never Lies — Print It or Bury It
+A 1920s newspaper mystery about one question: what do you print, and what do you hide?
+
+Developer: YoshiGame (solo developer)
+Release date: February 18, 2027
+Platforms: iPhone, iPad (iOS)
+Price: Free to play to the end, with ads. One in-app purchase removes them.
+Genre: Story-driven mystery / deduction adventure
+Setting: Port Thornbury, a fictional American harbor town, autumn 1927 (Prohibition)
+Length: Eight parts, 16 endings
+Languages: English, Japanese, German, French, Spanish, Brazilian Portuguese
+Orientation: Portrait and landscape
+Engine: Godot 4
+App Store: https://apps.apple.com/app/id6838216708
+Web: https://ta98cb250f.github.io/the-paper-never-lies/
+Contact: yoshigame832+newsdesk@gmail.com
+
+Port Thornbury, 1927. Prohibition is in its eighth year. Bootleg liquor moves through the docks, the police take their cut, and a warehouse has just burned to the ground. You run the desk of the Ledger, a struggling city newspaper, and tomorrow's front page is yours to make.
+Every morning you send reporters out across the map. They come back one by one with what they saw and heard, and every report hands you a word you can use. Sort the clues, work out what really happened, then decide how hard to say it: Suspect, Report or Assert.
+Column space is short. Lay out the front page and choose what runs. Bury what you would rather keep. Or sell it to the man on the telephone, who pays well for stories that never see print. Every edition moves your credibility, your circulation and the rumors on the street, and your reporters remember what you did with their work.
+Keep your hands clean, and the paper goes under. Every happy ending asks you to betray something.
+
+----------------------------------------
+
+The Paper Never Lies — 刷るか、隠すか
+何を刷り、何を隠すか。1920年代のアメリカを舞台にした新聞社ミステリー。
+
+開発: YoshiGame（個人開発）
+配信日: 2027年2月18日
+機種: iPhone・iPad（iOS）
+価格: 最後まで無料（広告あり）。購入で広告を消せます
+ジャンル: 物語で進む推理アドベンチャー
+舞台: 1927年秋、禁酒法時代のアメリカの架空の港町ポート・ソーンベリー
+ボリューム: 全八部・結末16
+言語: 日本語・英語・ドイツ語・フランス語・スペイン語・ブラジルポルトガル語
+画面の向き: 縦・横どちらも
+エンジン: Godot 4
+App Store: https://apps.apple.com/app/id6838216708
+Web: https://ta98cb250f.github.io/the-paper-never-lies/
+Contact: yoshigame832+newsdesk@gmail.com
+
+1927年、港町ポート・ソーンベリー。禁酒法は8年目。埠頭には密造酒が流れ、警官は分け前を取り、倉庫がひとつ焼け落ちた。あなたは傾きかけた新聞社「レジャー」のデスク。明日の一面を決めるのは、あなただ。
+毎朝、地図から行き先を選んで記者を送り出す。記者はひとりずつ戻り、見たこと、聞いたことを語る。報告のたびに、記事に使える言葉が手に入る。手がかりを整理盤に並べて本当は何が起きたのかを推理し、書き方の強さを選ぶ。疑いか、報道か、断定か。
+紙面は限られている。一面を組み、載せる記事を選ぶ。握りつぶしたいネタは伏せる。あるいは、紙面に出ない記事に高い値をつける電話の男に売る。号を出すたびに信用も部数も街の噂も動き、記者たちは自分の記事がどう扱われたかを覚えている。
+清廉潔白を貫けば、新聞は潰れる。幸せな結末には、何かを裏切ることが要る。
+
+----------------------------------------
