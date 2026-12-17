@@ -30,6 +30,26 @@ FONTS = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800
 APPLE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>'
 
 
+def bi(en, ja, tag="span", cls=""):
+    """英日の組。表示する方は html の data-lang で決まる（LANG_JS）。JS が無いときは両方出る。"""
+    c = f' class="{cls}"' if cls else ""
+    return f'<{tag} lang="en"{c}>{en}</{tag}><{tag} lang="ja"{c}>{ja}</{tag}>'
+
+
+# 言語の決め方：?lang=en|ja（保存する）→ 保存した選択 → 端末の第一言語が ja か地域が JP なら日本語、ほかは英語。
+LANG_JS = ("<script>(function(){var d=document.documentElement,s=null,q=null;"
+           "try{q=new URLSearchParams(location.search).get('lang')}catch(e){}"
+           "try{s=localStorage.getItem('yg-lang')}catch(e){}"
+           "if(q==='en'||q==='ja'){s=q;try{localStorage.setItem('yg-lang',q)}catch(e){}}"
+           "if(s!=='en'&&s!=='ja'){var l=(navigator.languages&&navigator.languages[0])||navigator.language||'en';"
+           "s=/^ja\\b/i.test(l)||/-JP$/i.test(l)?'ja':'en'}d.setAttribute('data-lang',s);d.lang=s})();</script>")
+SWITCH_JS = ("<script>document.querySelectorAll('.lang button').forEach(function(b){"
+             "function mark(){document.querySelectorAll('.lang button').forEach(function(x){"
+             "x.setAttribute('aria-pressed',x.dataset.set===document.documentElement.getAttribute('data-lang'))})}"
+             "mark();b.addEventListener('click',function(){var s=b.dataset.set,d=document.documentElement;"
+             "d.setAttribute('data-lang',s);d.lang=s;try{localStorage.setItem('yg-lang',s)}catch(e){}mark()})});</script>")
+
+
 def linkify(text):
     out = []
     pos = 0
@@ -65,11 +85,15 @@ def page(path, title, body, desc="", image="", accent=""):
         '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
         f'<link rel="stylesheet" href="{FONTS}">',
         f'<link rel="stylesheet" href="/assets/site.css?v={CSS_VER}">',
+        LANG_JS,
         "</head>",
         f"<body{style}>",
         '<header class="top"><div class="bar">'
         f'<a class="brand" href="/"><img src="/assets/yoshigame_logo_dark.webp" alt="{e(S["name"])}" width="640" height="137"></a>'
-        '<nav><a href="/#games">Games</a><a href="/#news">News</a><a href="#contact">Contact</a></nav>'
+        '<nav><a href="/#games">' + bi("Games", "ゲーム") + '</a><a href="/#news">' + bi("News", "お知らせ") + '</a>'
+        '<a href="#contact">' + bi("Contact", "連絡先") + '</a></nav>'
+        '<div class="lang" role="group" aria-label="Language"><button type="button" data-set="en">EN</button>'
+        '<button type="button" data-set="ja">日本語</button></div>'
         "</div></header>",
         "<main>",
     ]
@@ -77,14 +101,15 @@ def page(path, title, body, desc="", image="", accent=""):
         "</main>",
         '<footer class="foot" id="contact"><div class="wrap">',
         f'<div><img class="flogo" src="/assets/yoshigame_logo_dark.webp" alt="{e(S["name"])}" width="640" height="137">'
-        f'<p>{e(S["intro_en"])}<br><span lang="ja">{e(S["intro_ja"])}</span></p></div>',
-        '<div><h2>Contact <span class="ja">お問い合わせ</span></h2>'
-        f'<p><a class="mail" href="mailto:{e(S["contact"])}">{e(S["contact"])}</a></p>'
-        f'<p class="dim">{e(S["contact_note_en"])}<br><span lang="ja">{e(S["contact_note_ja"])}</span></p></div>',
-        '<div><h2>Games</h2><ul class="flinks">'
+        + bi(e(S["intro_en"]), e(S["intro_ja"]), "p") + "</div>",
+        '<div><h2>' + bi("Contact", "お問い合わせ") + '</h2>'
+        + f'<p><a class="mail" href="mailto:{e(S["contact"])}">{e(S["contact"])}</a></p>'
+        + bi(e(S["contact_note_en"]), e(S["contact_note_ja"]), "p", "dim") + "</div>",
+        '<div><h2>' + bi("Games", "ゲーム") + '</h2><ul class="flinks">'
         + "".join(f'<li><a href="/{g["slug"]}/">{e(g["title"])}</a></li>' for g in S["games"])
         + f'<li><a href="{e(S["news"]["url"])}">{e(S["news"]["link_text"])}</a></li></ul></div>',
         f'</div><p class="copy">© {e(S["name"])}</p></footer>',
+        SWITCH_JS,
         "</body>",
         "</html>",
     ]
@@ -113,7 +138,7 @@ def store_buttons(g):
     for s in g["stores"]:
         icon = APPLE if s["name"] == "App Store" else ""
         top = "Download on the" if s["name"] == "App Store" else "Available at"
-        note = f'<span class="snote">{e(s["note_en"])}</span>' if s.get("note_en") else ""
+        note = bi(e(s["note_en"]), e(s["note_ja"]), "span", "snote") if s.get("note_en") else ""
         rows.append(f'<div class="srow"><a class="store" href="{e(s["url"])}">{icon}<span><small>{top}</small>{e(s["name"])}</span></a>'
                     f'<span class="plat">{e(s["label"])}{note}</span></div>')
     return '<div class="stores">' + "".join(rows) + "</div>"
@@ -130,7 +155,7 @@ def chips(g):
 
 
 def title_ja(g):
-    return f'<span class="tja" lang="ja">{e(g["title_ja"])}</span>' if g.get("title_ja") else ""
+    return f'<span class="tja">{e(g["title_ja"])}</span>' if g.get("title_ja") else ""
 
 
 def build_home():
@@ -144,30 +169,32 @@ def build_home():
     body = [
         f'<section class="hero" style="--accent:{feat["accent"]}"><img class="bg" src="/{feat["cover"]}" alt="">'
         '<div class="wrap hgrid"><div class="htext">',
-        f'<p class="badge">{e(feat["badge_en"])}</p>' if feat.get("badge_en") else "",
+        f'<p class="badge">{bi(e(feat["badge_en"]), e(feat["badge_ja"]))}</p>' if feat.get("badge_en") else "",
         logo,
-        f'<p class="lead">{e(feat["short_en"])}</p><p class="lead ja" lang="ja">{e(feat["short_ja"])}</p>',
+        bi(e(feat["short_en"]), e(feat["short_ja"]), "p", "lead"),
         store_buttons(feat),
-        f'<p class="hlinks"><a class="btn" href="/{feat["slug"]}/">Learn more</a>'
-        + (f'<a class="btn ghost" href="/{feat["slug"]}/press-kit/">Press Kit</a>' if feat.get("press_kit") else "")
+        f'<p class="hlinks"><a class="btn" href="/{feat["slug"]}/">{bi("Learn more", "くわしく見る")}</a>'
+        + (f'<a class="btn ghost" lang="en" href="/{feat["slug"]}/press-kit/">Press Kit</a>'
+           f'<a class="btn ghost" lang="ja" href="/{feat["slug"]}/press-kit/ja.html">報道向け資料</a>' if feat.get("press_kit") else "")
         + "</p></div>",
         vid,
         "</div></section>",
-        '<section class="wrap" id="games"><h2 class="sec">Games <span class="ja">ゲーム</span></h2><div class="cards">',
+        '<section class="wrap" id="games"><h2 class="sec">' + bi("Games", "ゲーム") + '</h2><div class="cards">',
     ]
     for g in S["games"]:
         body.append(
             f'<a class="card" href="/{g["slug"]}/" style="--accent:{g["accent"]}">'
             f'<div class="cimg"><img src="/{g["cover"]}" alt="" loading="lazy" width="1600" height="900"></div>'
             f'<div class="cbody"><img class="cicon" src="/{g["icon"]}" alt="" loading="lazy" width="256" height="256">'
-            f'<p class="genre">{e(g["genre_en"])}</p><h3>{e(g["title"])}{title_ja(g)}</h3>'
-            f'<p>{e(g["short_en"])}</p>{chips(g)}<span class="more">Support &amp; details →</span></div></a>')
+            f'<p class="genre">{bi(e(g["genre_en"]), e(g["genre_ja"]))}</p><h3>{e(g["title"])}{title_ja(g)}</h3>'
+            + bi(e(g["short_en"]), e(g["short_ja"]), "p") + chips(g)
+            + f'<span class="more">{bi("Support &amp; details →", "サポートとくわしい情報 →")}</span></div></a>')
     body.append("</div></section>")
     n = S["news"]
     body.append(
-        f'<section class="wrap" id="news"><div class="news"><div><h2 class="sec">{e(n["label_en"])} <span class="ja">{e(n["label_ja"])}</span></h2>'
-        f'<p>{e(n["text_en"])}<br><span lang="ja" class="dim">{e(n["text_ja"])}</span></p></div>'
-        f'<a class="btn" href="{e(n["url"])}">Follow on {e(n["link_text"])}</a></div></section>')
+        f'<section class="wrap" id="news"><div class="news"><div><h2 class="sec">{bi(e(n["label_en"]), e(n["label_ja"]))}</h2>'
+        + bi(e(n["text_en"]), e(n["text_ja"]), "p") + "</div>"
+        f'<a class="btn" href="{e(n["url"])}">{bi("Follow on " + e(n["link_text"]), e(n["link_text"]) + " をフォロー")}</a></div></section>')
     page("index.html", S["name"] + " — Indie games", body, desc=S["intro_en"], image=feat["cover"])
 
 
@@ -175,33 +202,34 @@ def game_hero(g, small=False):
     return [
         f'<section class="ghero{" small" if small else ""}"><img class="bg" src="/{g["cover"]}" alt="">'
         f'<div class="wrap"><img class="gicon" src="/{g["icon"]}" alt="" width="128" height="128">'
-        f'<div><p class="genre">{e(g["genre_en"])} <span lang="ja">· {e(g["genre_ja"])}</span></p>'
+        f'<div><p class="genre">{bi(e(g["genre_en"]), e(g["genre_ja"]))}</p>'
         f'<h1>{e(g["title"])}{title_ja(g)}</h1>' + ("" if small else chips(g)) + "</div></div></section>"]
 
 
 def build_support(g):
     faq = []
     for q in g.get("faq", []):
-        faq.append(f'<details><summary>{e(q["q_en"])}<span class="qja" lang="ja">{e(q["q_ja"])}</span></summary>'
-                   f'<p>{e(q["a_en"])}</p><p lang="ja" class="dim">{e(q["a_ja"])}</p></details>')
+        faq.append(f'<details><summary>{bi(e(q["q_en"]), e(q["q_ja"]), "span", "q")}</summary>'
+                   + bi(e(q["a_en"]), e(q["a_ja"]), "p") + "</details>")
     shots = "".join(f'<img src="/assets/games/{g["slug"]}/screen{i}.webp" alt="" loading="lazy">'
                     for i in range(1, g.get("screens", 0) + 1))
     video = ""
     if g.get("video"):
         video = (f'<video src="/{g["video"]}" controls muted playsinline preload="metadata" '
                  f'poster="/assets/games/{g["slug"]}/screen2.webp"></video>')
-    side = [f'<aside class="side"><div class="box"><h2>Get the game</h2>{store_buttons(g)}</div>',
-            f'<div class="box"><h2>Contact <span class="ja">お問い合わせ</span></h2><p>{e(g["contact_en"])}<br><span lang="ja" class="dim">{e(g["contact_ja"])}</span></p>'
-            f'<p><a class="mail" href="mailto:{e(g["contact"])}">{e(g["contact"])}</a></p>'
-            f'<p class="dim small">{e(g["contact_hint_en"])}</p><p class="dim small" lang="ja">{e(g["contact_hint_ja"])}</p></div>',
-            f'<div class="box links"><a href="/{g["slug"]}/privacy-policy/">Privacy Policy <span lang="ja">プライバシーポリシー</span><b>→</b></a>'
-            + (f'<a href="/{g["slug"]}/press-kit/">Press Kit <span lang="ja">報道向け資料</span><b>→</b></a>' if g.get("press_kit") else "")
+    side = [f'<aside class="side"><div class="box"><h2>{bi("Get the game", "ダウンロード")}</h2>{store_buttons(g)}</div>',
+            f'<div class="box"><h2>{bi("Contact", "お問い合わせ")}</h2>' + bi(e(g["contact_en"]), e(g["contact_ja"]), "p")
+            + f'<p><a class="mail" href="mailto:{e(g["contact"])}">{e(g["contact"])}</a></p>'
+            + bi(e(g["contact_hint_en"]), e(g["contact_hint_ja"]), "p", "dim small") + "</div>",
+            f'<div class="box links"><a href="/{g["slug"]}/privacy-policy/">{bi("Privacy Policy", "プライバシーポリシー")}<b>→</b></a>'
+            + (f'<a lang="en" href="/{g["slug"]}/press-kit/">Press Kit<b>→</b></a>'
+               f'<a lang="ja" href="/{g["slug"]}/press-kit/ja.html">報道向け資料<b>→</b></a>' if g.get("press_kit") else "")
             + "</div></aside>"]
     body = game_hero(g) + [
         '<div class="wrap two"><div class="maincol">',
-        f'<section><h2 class="sec">About <span class="ja">紹介</span></h2><p class="lead">{e(g["about_en"])}</p><p lang="ja" class="dim">{e(g["about_ja"])}</p></section>',
-        f'<section><h2 class="sec">Screenshots <span class="ja">画面</span></h2><div class="shots">{video}{shots}</div></section>' if shots else "",
-        f'<section><h2 class="sec">FAQ <span class="ja">よくある質問</span></h2><div class="faq">{"".join(faq)}</div></section>',
+        f'<section><h2 class="sec">{bi("About", "紹介")}</h2>' + bi(e(g["about_en"]), e(g["about_ja"]), "p", "lead") + "</section>",
+        f'<section><h2 class="sec">{bi("Screenshots", "画面")}</h2><div class="shots">{video}{shots}</div></section>' if shots else "",
+        f'<section><h2 class="sec">{bi("FAQ", "よくある質問")}</h2><div class="faq">{"".join(faq)}</div></section>',
         "</div>", *side, "</div>",
     ]
     page(f'{g["slug"]}/index.html', f'{g["title"]} — Support', body, desc=g["short_en"], image=g["cover"], accent=g["accent"])
@@ -232,7 +260,7 @@ def render_policy(text):
             ja = bool(re.search(r"[ぁ-んァ-ン一-龥]", line[2:]))
             if out:
                 out.append("</section>")
-            out.append(f'<section class="doc" id="{"ja" if ja else "en"}"{" lang=\"ja\"" if ja else ""}><h2>{e(line[2:])}</h2>')
+            out.append(f'<section class="doc" id="{"ja" if ja else "en"}" lang="{"ja" if ja else "en"}"><h2>{e(line[2:])}</h2>')
         elif line.startswith("- "):
             if para:
                 flush()
@@ -250,15 +278,15 @@ def build_policy(g):
     p = os.path.join(ROOT, "src", "policies", g["slug"] + ".txt")
     text = open(p, encoding="utf-8").read()
     body = game_hero(g, small=True) + [
-        '<div class="wrap narrow"><p class="tabs"><a href="#en">English</a><a href="#ja" lang="ja">日本語</a></p>',
+        '<div class="wrap narrow"><p class="tabs"><a href="#en">English</a><a href="#ja">日本語</a></p>',
         *render_policy(text),
         f'<p class="back"><a class="btn ghost" href="/{g["slug"]}/">← {e(g["title"])}</a></p></div>']
     page(f'{g["slug"]}/privacy-policy/index.html', f'Privacy Policy — {g["title"]}', body, image=g["cover"], accent=g["accent"])
 
 
 def build_404():
-    body = ['<div class="wrap narrow"><section class="doc"><h2>Page not found</h2><p>The page you are looking for is not here.</p>'
-            '<p lang="ja">お探しのページは見つかりませんでした。</p><p><a class="btn" href="/">YoshiGame</a></p></section></div>']
+    body = ['<div class="wrap narrow"><section class="doc"><h2>' + bi("Page not found", "ページが見つかりません") + "</h2>"
+            + bi("The page you are looking for is not here.", "お探しのページは見つかりませんでした。", "p") + '<p><a class="btn" href="/">YoshiGame</a></p></section></div>']
     page("404.html", "Page not found — " + S["name"], body)
 
 
