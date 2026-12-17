@@ -16,10 +16,14 @@ import html
 import json
 import os
 import re
+import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 S = json.load(open(os.path.join(ROOT, "src", "site.json"), encoding="utf-8"))
 e = html.escape
+# --preview <dir>: リンクを …/index.html にした写しを <dir> に書く（マージ前に見るため。公開には使わない）
+PREVIEW = "--preview" in sys.argv
+OUT = sys.argv[sys.argv.index("--preview") + 1] if PREVIEW else ROOT
 CSS_VER = hashlib.sha1(open(os.path.join(ROOT, "assets", "site.css"), "rb").read()).hexdigest()[:8]
 
 
@@ -70,10 +74,21 @@ def page(path, title, body, lang="en", desc=""):
         "</body>",
         "</html>",
     ]
-    full = os.path.join(ROOT, path)
+    text = "\n".join(x for x in head + body + foot if x != "") + "\n"
+    # サイトの中のリンクはページからの相対にする（どの場所に置いても開ける）。404.html は深さが決まらないので / のまま。
+    if path != "404.html":
+        up = "../" * path.count("/")
+
+        def rel(m):
+            target = m.group(2)
+            if PREVIEW and (target == "" or target.endswith("/")):
+                target += "index.html"
+            return f'{m.group(1)}="{(up + target) or "./"}'
+        text = re.sub(r'(href|src|srcset)="/(?!/)([^"]*)', rel, text)
+    full = os.path.join(OUT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     with open(full, "w", encoding="utf-8") as f:
-        f.write("\n".join(x for x in head + body + foot if x != "") + "\n")
+        f.write(text)
 
 
 def stores(g, cls="stores"):
