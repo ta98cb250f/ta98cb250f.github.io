@@ -1,0 +1,67 @@
+# Privacy Policy — Shiomi OS
+
+Last updated: November 23, 2026
+
+This policy explains how "Shiomi OS" (汐見 OS), developed by YoshiGame, handles your information.
+
+## Information we collect
+We do not run our own servers and do not collect your personal data ourselves.
+
+## Advertising (iPhone, iPad and Android versions)
+The free mobile versions show ads through Google AdMob, provided by Google. Ads appear after the end-of-chapter screen, when you choose to watch one to unlock a story or to continue a mini-game in the in-game Store, and between rounds of some of those mini-games. To show and measure ads, Google may collect the following from your device: an advertising identifier (device ID), your approximate location based on your IP address, how you use the app and ads (such as app launches, taps and the ads you have seen), and crash and performance data. Google uses this information as described in "How Google uses information from sites or apps that use our services": https://policies.google.com/technologies/partner-sites
+- On iPhone and iPad, the advertising identifier is used for personalized ads only if you allow tracking when the app asks you. You can change this at any time in Settings > Privacy & Security > Tracking.
+- If you are in the European Economic Area, the United Kingdom or Switzerland, the app asks for your consent before personalized ads are shown. You can change your choice at any time from "Ad privacy settings" on the game's settings screen.
+- Buying "No Ads + All Stories" removes all ads.
+The Steam (PC) version has no ads.
+
+## Data stored on your device
+Save data and settings are stored only on your device. They may be included in your device backups, which are handled by the device maker under their privacy policy. Deleting the app deletes this data.
+
+## The in-game phone
+The phone shown in the game is fictional. The game does not access your device's camera, microphone, photo library, contacts, or location. The in-game browser only shows pages bundled with the game.
+
+## Purchases
+In-app purchases are processed by Apple or Google. We do not receive your payment information.
+
+## Children
+The game is not directed at children under 13, and we do not knowingly collect information from children. Ads are limited to content suitable for ages 13 and up.
+
+## Changes
+If this policy changes, we will update this page and the date above.
+
+## Contact
+yoshigame832+shiomios@gmail.com
+
+# プライバシーポリシー — 汐見 OS
+
+最終更新日: 2026年11月23日
+
+このポリシーは、YoshiGame が開発した「汐見 OS」（Shiomi OS）での情報の扱いを説明するものです。
+
+## 集める情報
+私たちは自分のサーバーを持たず、あなたの個人のデータを自分で集めることはありません。
+
+## 広告（iPhone・iPad・Android 版）
+無料のモバイル版では、Google が提供する Google AdMob で広告を表示します。広告が出るのは、章の終わりの画面の後、シナリオの開放やゲームの中の「ストア」の遊びを続けるために自分で広告を選んだとき、それらの遊びの一部で次の回を始めるときです。広告の表示と測定のため、Google が端末から次の情報を集めることがあります: 広告 ID（デバイス ID）、IP アドレスから推定するおおよその位置、アプリと広告の使い方（アプリの起動・タップ・見た広告など）、クラッシュと動作の状態。Google はこれらの情報を「Google のサービスを使用するサイトやアプリから収集した情報の Google による使用」のとおりに使います: https://policies.google.com/technologies/partner-sites?hl=ja
+- iPhone と iPad では、アプリが尋ねたときにトラッキングを許可した場合だけ、広告 ID をあなたに合った広告に使います。設定 > プライバシーとセキュリティ > トラッキング でいつでも変えられます。
+- 欧州経済領域・英国・スイスでは、あなたに合った広告を出す前に同意を尋ねます。ゲームの設定の画面の「広告のプライバシー設定」から、いつでも選び直せます。
+- 「広告なし＋全シナリオ開放」を購入すると、広告はすべて表示されなくなります。
+Steam（パソコン）版には広告がありません。
+
+## 端末に保存されるデータ
+セーブデータと設定は端末の中にだけ保存されます。端末のバックアップに含まれることがあり、その扱いは端末のメーカーのプライバシーポリシーに従います。アプリを削除すると、これらのデータも削除されます。
+
+## ゲームの中のスマホ
+ゲームの中のスマホは作り物です。端末のカメラ・マイク・写真ライブラリ・連絡先・位置情報は使いません。ゲームの中のブラウザは、ゲームに同梱したページだけを表示します。
+
+## 購入
+アプリ内課金は Apple または Google が処理します。支払いの情報を私たちが受け取ることはありません。
+
+## 子どもについて
+本ゲームは 13 歳未満の子どもを対象にしておらず、子どもの情報を意図して集めることはありません。広告は 13 歳以上に適した内容に限っています。
+
+## 変更
+このポリシーを変えるときは、このページと上の日付を更新します。
+
+## お問い合わせ
+yoshigame832+shiomios@gmail.com

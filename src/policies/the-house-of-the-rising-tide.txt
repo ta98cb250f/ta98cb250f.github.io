@@ -1,0 +1,47 @@
+# Privacy Policy — The House of the Rising Tide
+
+Last updated: 2026/11/19
+
+The House of the Rising Tide ("the game") is developed by YoshiGame.
+
+## Data we collect
+The game does not collect, store on our servers, or share any personal data. It contains no advertising, no analytics, and no tracking.
+
+## Data stored on your device
+Your save data and settings are stored only on your device. On iPhone and iPad, they may be included in your device backups, which are handled by Apple under Apple's privacy policy. On Apple TV and Fire TV, they are kept in the app's storage on the device and are deleted when you delete the app.
+
+## Purchases
+On iPhone, iPad, and Apple TV, in-app purchases are processed by Apple through the App Store. On Fire TV, the game is purchased through the Amazon Appstore and the payment is processed by Amazon. We do not receive your payment information. Apple and Amazon handle their own data under their own privacy policies.
+
+## Children
+The game does not knowingly collect information from anyone, including children.
+
+## Changes
+If this policy changes, we will update this page and the date above.
+
+## Contact
+yoshigame832+thotrt@gmail.com
+
+# プライバシーポリシー — 満ち潮の館
+
+最終更新日：2026年11月19日
+
+「満ち潮の館」（以下「本作」）は YoshiGame が開発しています。
+
+## 収集する情報
+本作は、個人情報を収集・保存・共有しません。広告、利用状況の解析、トラッキングは行いません。
+
+## 端末に保存される情報
+セーブデータと設定は、お使いの端末の中にだけ保存されます。iPhone・iPad では端末のバックアップに含まれることがあり、その扱いは Apple のプライバシーポリシーによります。Apple TV と Fire TV では端末内のアプリの保存領域に置かれ、アプリを削除すると消えます。
+
+## 購入について
+iPhone・iPad・Apple TV では、App 内課金は App Store を通じて Apple が処理します。Fire TV では、本作は Amazon アプリストアで購入され、支払いは Amazon が処理します。開発者が支払い情報を受け取ることはありません。Apple と Amazon が扱う情報は、それぞれのプライバシーポリシーによります。
+
+## お子さまの情報
+本作は、お子さまを含め、どなたの情報も意図して収集しません。
+
+## 変更
+このポリシーを変えるときは、このページと上の日付を更新します。
+
+## お問い合わせ
+yoshigame832+thotrt@gmail.com

@@ -1,0 +1,102 @@
+{
+  "_note": "サイトの中身はこのファイルと src/policies/<slug>.txt だけに書く。直したら python3 tools/build.py で HTML を書き出し直す（HTML を手で直さない）。ゲームを足すときは games に1つ足し、ポリシーの文を src/policies/<slug>.txt に置く。",
+  "base_url": "https://ta98cb250f.github.io",
+  "name": "YoshiGame",
+  "intro_en": "YoshiGame is an individual game developer making games.",
+  "intro_ja": "YoshiGame は、ゲームを作っている個人開発者です。",
+  "contact": "yoshigame832@gmail.com",
+  "contact_note_en": "We reply in English or Japanese.",
+  "contact_note_ja": "英語または日本語でお返事します。",
+  "news": {"label_en": "News", "label_ja": "最新情報", "text_en": "Development updates and release news", "text_ja": "開発の進捗とリリース情報", "url": "https://x.com/yoshigame832", "link_text": "X (@yoshigame832)"},
+  "games": [
+    {
+      "slug": "the-paper-never-lies",
+      "title": "The Paper Never Lies",
+      "title_ja": "",
+      "stores": [
+        {"label": "iPhone・iPad", "name": "App Store", "url": "https://apps.apple.com/app/id6838216708", "note_en": "February 18, 2027", "note_ja": "2027年2月18日配信"}
+      ],
+      "short_en": "Port Thornbury, 1927. You run the city desk of a struggling evening paper during Prohibition. Send reporters across the map, sort what they bring back, and decide what to print, what to hold, and what to sell. What you publish shapes the town and how the story ends.",
+      "short_ja": "1927年、禁酒法時代の港町ポート・ソーンベリー。傾きかけた夕刊紙のシティ・デスクとして、記者を送り、持ち帰った報告を読み解き、何を刷り、何を伏せ、何を売るかを決めるゲームです。出した記事が町と結末を変えます。",
+      "about_en": "Port Thornbury, 1927. You run the city desk of a struggling evening paper during Prohibition. Send reporters across the map, sort what they bring back, and decide what to print, what to hold, and what to sell. What you publish shapes the town and how the story ends.",
+      "about_ja": "1927年、禁酒法時代の港町ポート・ソーンベリー。傾きかけた夕刊紙のシティ・デスクとして、記者を送り、持ち帰った報告を読み解き、何を刷り、何を伏せ、何を売るかを決めるゲームです。出した記事が町と結末を変えます。",
+      "contact": "yoshigame832+newsdesk@gmail.com",
+      "contact_en": "For questions or bug reports, email:",
+      "contact_ja": "ご質問、不具合のご報告は、次のアドレスへメールでお願いします：",
+      "contact_hint_en": "Please include your device model, iOS version, and what happened. We reply in English or Japanese.",
+      "contact_hint_ja": "お使いの機種、iOS のバージョン、起きたことを書いていただけると助かります。",
+      "faq": [
+        {"q_en": "I bought \"Remove Ads\", but the ads are back.", "a_en": "Open Settings in the game and tap \"Restore Purchases\". Use the same Apple Account you bought it with.",
+         "q_ja": "「広告を消す」を購入したのに、広告がまた出ます。", "a_ja": "ゲーム内の「設定」を開き、「購入を復元」を押してください。購入したときと同じ Apple アカウントで行ってください。"},
+        {"q_en": "Where is my save data?", "a_en": "Save data is stored only on your device. If you delete the app, your save data is deleted too.",
+         "q_ja": "セーブデータはどこにありますか。", "a_ja": "お使いの端末の中だけに保存されます。アプリを削除すると、セーブデータも消えます。"},
+        {"q_en": "Can I change the language?", "a_en": "Yes. Open Settings in the game. The game supports English, Japanese, German, French, Spanish, and Brazilian Portuguese.",
+         "q_ja": "表示言語を変えられますか。", "a_ja": "はい。ゲーム内の「設定」で変えられます。英語・日本語・ドイツ語・フランス語・スペイン語・ポルトガル語（ブラジル）に対応しています。"},
+        {"q_en": "Which devices are supported?", "a_en": "iPhone and iPad with iOS / iPadOS 15.0 or later.",
+         "q_ja": "対応している端末は？", "a_ja": "iOS / iPadOS 15.0 以降の iPhone と iPad です。"}
+      ],
+      "press_kit": true
+    },
+    {
+      "slug": "the-house-of-the-rising-tide",
+      "title": "The House of the Rising Tide",
+      "title_ja": "満ち潮の館",
+      "stores": [
+        {"label": "iPhone・iPad・Apple TV", "name": "App Store", "url": "https://apps.apple.com/app/id6832201991"},
+        {"label": "Amazon Fire TV (Vega OS)", "name": "Amazon", "url": "https://www.amazon.co.jp/gp/product/B0HS4YBKFF/"}
+      ],
+      "short_en": "A time-loop mystery novel.",
+      "short_ja": "ループ型ミステリーノベルです。",
+      "about_en": "The House of the Rising Tide (満ち潮の館) is a time-loop mystery novel by YoshiGame for iPhone, iPad, Apple TV, and Amazon Fire TV.",
+      "about_ja": "「満ち潮の館」は、YoshiGame が制作した iPhone・iPad・Apple TV・Amazon Fire TV 向けのループ型ミステリーノベルです。",
+      "contact": "yoshigame832+thotrt@gmail.com",
+      "contact_en": "For questions, bug reports, or purchase problems, email:",
+      "contact_ja": "ご質問、不具合のご報告、購入に関するご相談は、次のアドレスへメールでお願いします：",
+      "contact_hint_en": "Please include your device model, its software version (iOS, tvOS, or Fire TV), and what happened.",
+      "contact_hint_ja": "お使いの機種、ソフトウェアのバージョン（iOS・tvOS・Fire TV のいずれか）、起きたことを書いていただけると助かります。",
+      "faq": [
+        {"q_en": "(iPhone / iPad / Apple TV) I bought the full game, but it is locked again.", "a_en": "On the title screen, tap \"Get Full Game\", then \"Restore Purchase\". Use the same Apple Account you bought it with.",
+         "q_ja": "（iPhone・iPad / Apple TV）全編を購入したのに、また体験版に戻っています。", "a_ja": "タイトル画面の「全編を解放」から「購入を復元」を押してください。購入したときと同じ Apple アカウントで行ってください。"},
+        {"q_en": "(Fire TV) Is there a free trial or an in-app purchase?", "a_en": "No. On Fire TV, the game is sold as a paid app on the Amazon Appstore and includes the full story. If you reinstall it, download it again from the Appstore with the same Amazon account.",
+         "q_ja": "（Fire TV）体験版や App 内課金はありますか。", "a_ja": "ありません。Fire TV 版は Amazon アプリストアの有料アプリで、最初から全編を遊べます。入れ直すときは、購入したときと同じ Amazon アカウントでアプリストアからダウンロードしてください。"},
+        {"q_en": "Where is my save data?", "a_en": "Save data is stored only on your device. If you delete the app, your save data is deleted too.",
+         "q_ja": "セーブデータはどこにありますか。", "a_ja": "お使いの端末の中だけに保存されます。アプリを削除すると、セーブデータも消えます。"},
+        {"q_en": "Can I change the language?", "a_en": "Yes. Open Settings in the game. The game supports English, Japanese, Simplified Chinese, Korean, Russian, Spanish, and Brazilian Portuguese.",
+         "q_ja": "表示言語を変えられますか。", "a_ja": "はい。ゲーム内の「設定」で変えられます。日本語・英語・簡体字中国語・韓国語・ロシア語・スペイン語・ポルトガル語（ブラジル）に対応しています。"},
+        {"q_en": "Which devices are supported?", "a_en": "iPhone and iPad with iOS / iPadOS 15.0 or later, Apple TV with tvOS 15.0 or later, and Amazon Fire TV devices running Vega OS (such as Fire TV Stick 4K Select). The Fire TV version is currently available in the United States only.",
+         "q_ja": "対応している端末は？", "a_ja": "iOS / iPadOS 15.0 以降の iPhone と iPad、tvOS 15.0 以降の Apple TV、および Vega OS を搭載した Amazon Fire TV（Fire TV Stick 4K Select など）です。Fire TV 版は、いまは米国でのみ販売しています。"},
+        {"q_en": "(Fire TV) How do I play with the remote?", "a_en": "Select advances the text. Back opens the menu. Up opens the backlog, and Down hides the text window. Play/Pause turns Auto mode on or off, and Fast Forward turns Skip mode on or off.",
+         "q_ja": "（Fire TV）リモコンでの操作は？", "a_ja": "決定ボタンで文章を進めます。戻るボタンでメニューを開きます。上でバックログ、下で文章の枠を隠します。再生/一時停止でオート、早送りでスキップを切り替えます。"},
+        {"q_en": "(Apple TV) How do I play with the Siri Remote?", "a_en": "Press the clickpad to advance the text and select. Use up/down/left/right on the clickpad to move the cursor and scroll the backlog. Play/Pause turns auto mode on and off. Menu opens the system menu while reading (Backlog and Skip are there) and goes back on other screens. On the title screen, Menu returns to the Home Screen. A game controller also works.",
+         "q_ja": "（Apple TV）Siri Remote での操作は？", "a_ja": "クリックパッドを押し込むと、文を送る・決定します。クリックパッドの上下左右でカーソルを動かし、バックログをスクロールします。再生/一時停止でオートの入・切。Menu は、読んでいる間はシステムメニュー（バックログ・スキップはここ）を開き、ほかの画面では前に戻ります。タイトル画面で Menu を押すとホーム画面に戻ります。ゲームコントローラーでも遊べます。"}
+      ]
+    },
+    {
+      "slug": "shiomi-os",
+      "title": "Shiomi OS",
+      "title_ja": "汐見 OS",
+      "stores": [
+        {"label": "iPhone・iPad", "name": "App Store", "url": "https://apps.apple.com/us/app/shiomi-os/id6832578298"}
+      ],
+      "short_en": "A story game played through a single smartphone on your screen.",
+      "short_ja": "画面の中の一台のスマホで、メッセージ・電話・写真・Web をたどって物語を読み進めるゲームです。",
+      "about_en": "A story game played through a single smartphone on your screen. Read messages, answer calls, take photos and look things up on the in-game web to follow ten stories set in the harbor town of Shiomi. The first story is free; the one-time in-app purchase \"Unlock All Stories\" opens every story, including ones added later.",
+      "about_ja": "画面の中の一台のスマホで、メッセージ・電話・写真・Web をたどって物語を読み進めるゲームです。港町・汐見を舞台にした 10 のシナリオを収録。最初のシナリオは無料で、アプリ内課金「全シナリオの開放」（買い切り）で今後追加するシナリオも含めてすべて遊べます。",
+      "contact": "yoshigame832+shiomios@gmail.com",
+      "contact_en": "For questions, bug reports, or purchase problems, email:",
+      "contact_ja": "ご質問、不具合のご報告、購入に関するご相談は、次のアドレスへメールでお願いします：",
+      "contact_hint_en": "Please include your device model, iOS version, and what happened. We reply in English or Japanese.",
+      "contact_hint_ja": "お使いの機種、iOS のバージョン、起きたことを書いていただけると助かります。",
+      "faq": [
+        {"q_en": "I bought the full game, but it is locked again.", "a_en": "On the title screen, choose a locked story and tap \"Restore Purchase\". Use the same Apple Account you bought it with.",
+         "q_ja": "全編を購入したのに、また体験版に戻っています。", "a_ja": "タイトル画面で鍵の付いたシナリオを選び、「購入を復元」を押してください。購入したときと同じ Apple アカウントで行ってください。"},
+        {"q_en": "Where is my save data?", "a_en": "Save data is stored only on your device. If you delete the app, your save data is deleted too.",
+         "q_ja": "セーブデータはどこにありますか。", "a_ja": "お使いの端末の中だけに保存されます。アプリを削除すると、セーブデータも消えます。"},
+        {"q_en": "Can I change the language?", "a_en": "Yes. Open Settings in the game. The game supports English, Japanese, Simplified Chinese, Korean, Russian, Spanish, and Brazilian Portuguese.",
+         "q_ja": "表示言語を変えられますか。", "a_ja": "はい。ゲーム内の「設定」で変えられます。日本語・英語に対応しています。"},
+        {"q_en": "Which devices are supported?", "a_en": "iPhone and iPad with iOS / iPadOS 15.0 or later.",
+         "q_ja": "対応している端末は？", "a_ja": "iOS / iPadOS 15.0 以降の iPhone と iPad です。"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+/* YoshiGame のサイト共通の見た目。tools/build.py の HTML とだけ組む。 */
+:root{--bg:#f6f4ef;--card:#fff;--ink:#22201c;--sub:#5f5a52;--line:#ddd6ca;--link:#9b2a1e;--accent:#9b2a1e}
+@media (prefers-color-scheme:dark){:root{--bg:#171513;--card:#211e1b;--ink:#ece6dc;--sub:#b3aa9c;--line:#3a352f;--link:#f0a58f;--accent:#e8bc68}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+a{color:var(--link);overflow-wrap:anywhere}
+header.site,main,footer.site{max-width:860px;margin:0 auto;padding:0 20px}
+header.site{padding-top:28px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.brand img{display:block;width:min(260px,70vw);height:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:12px;font-size:.92em}
+nav a{color:var(--sub);text-decoration:none}nav a:hover{color:var(--link)}
+main{padding-top:24px;padding-bottom:24px}
+h1{font-size:1.6em;line-height:1.35;margin:.4em 0 .6em}
+h2{font-size:1.2em;line-height:1.4;margin:2em 0 .5em;padding-bottom:4px;border-bottom:1px solid var(--line)}
+.ja,.en{font-weight:normal;color:var(--sub);font-size:.85em}
+.intro p{margin:.2em 0}
+.game{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px 22px 14px;margin:18px 0}
+.game h2{border:0;margin:.8em 0 .2em}.game h2 a{color:var(--ink);text-decoration:none}
+.stores{list-style:none;padding:0;margin:.4em 0 .8em}.stores li{margin:.2em 0}
+.stores .label{color:var(--sub)}.stores .note{color:var(--sub);font-size:.9em}
+a.store{display:inline-block;padding:1px 12px;border:1px solid var(--accent);border-radius:999px;text-decoration:none;color:var(--accent);font-weight:600;font-size:.92em}
+.links{font-weight:600}
+.doc .mail{font-weight:600;margin:.2em 0}
+.qa{margin:1em 0 1.4em}.qa p{margin:.15em 0}.qa .q{font-weight:600}.qa .q[lang=ja]{margin-top:.6em}
+.policy section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 24px 18px;margin:20px 0}
+.policy h2{font-size:1.08em;margin-top:1.6em}
+.back{margin-top:2em}
+footer.site{border-top:1px solid var(--line);padding-top:8px;padding-bottom:40px;color:var(--sub);font-size:.95em}
+footer.site h2{border:0;font-size:1em;margin:1em 0 .2em;color:var(--ink)}
+footer.site p{margin:.3em 0}.copy{margin-top:1.2em!important;font-size:.85em}
+@media (max-width:600px){body{font-size:16px}.game,.policy section{padding-left:16px;padding-right:16px}}
